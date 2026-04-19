@@ -1,0 +1,7 @@
+logging:
+  level:
+    com.tdeb.taskmanager: DEBUG
+
+app:
+  seed:
+    enabled: true
